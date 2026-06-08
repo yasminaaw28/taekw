@@ -1,0 +1,59 @@
+.menu {
+  background-color: #367ce2;
+  padding: 20px;
+}
+.forside {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  text-align: center;
+}
+.menu nav {
+  display: flex;
+  justify-content: center;
+  gap: 230px;
+}
+.footer {
+  background-color: #367ce2;
+  padding: 1px 1px;
+  margin-top: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #d9d9d9;
+}
+.priser-tekst {
+  margin-top: 40px;
+}
+.priser-text {
+  margin-bottom: 40px;
+}
+.udmeldelse-tekst {
+  margin-top: 40px;
+}
+.underoverskrift {
+  margin-bottom: 15px;
+}
+.knap {
+  background-color: red;
+  color: black;
+  border-radius: 50px;
+  padding: 7px 7px;
+  text-decoration: none;
+  font-size: 16px;
+  display: inline-block;
+}
